@@ -1,0 +1,51 @@
+/* Topbar Styles */
+.topbar {
+  position: relative;
+  z-index: 1000;
+}
+
+/* Animation du gradient en haut */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Animation des icônes de contact */
+.contact-icon {
+  transition: all 0.2s ease;
+}
+
+/* Animation des icônes sociales */
+.social-icon {
+  transition: all 0.2s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .topbar .MuiStack-root {
+    gap: 2rem !important;
+  }
+}
+
+@media (max-width: 960px) {
+  .topbar {
+    display: none !important;
+  }
+}
+
+/* Hover effects améliorés */
+.topbar .MuiBox-root:hover {
+  cursor: pointer;
+}
+
+/* Smooth transitions */
+.topbar * {
+  transition: all 0.2s ease;
+}

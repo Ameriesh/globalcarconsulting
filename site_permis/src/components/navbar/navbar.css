@@ -1,0 +1,133 @@
+/* Navbar Styles */
+.MuiAppBar-root {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Animation pour le logo */
+.MuiAppBar-root .logo-container {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.MuiAppBar-root .logo-container:hover {
+  transform: scale(1.05);
+}
+
+/* Animation pour les boutons de navigation */
+.MuiAppBar-root .nav-button {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.MuiAppBar-root .nav-button:hover {
+  transform: translateY(-2px);
+}
+
+/* Animation pour les boutons d'action */
+.MuiAppBar-root .action-button {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.MuiAppBar-root .action-button:hover {
+  transform: translateY(-2px);
+}
+
+/* Animation pour les boutons d'action */
+.MuiAppBar-root .action-button {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.MuiAppBar-root .action-button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #1946a3, #a26175) !important;
+  color: white !important;
+  box-shadow: 0 8px 25px rgba(25, 70, 163, 0.3);
+}
+
+.navbar .MuiButton-root.active {
+  background: linear-gradient(135deg, #1946a3, #a26175) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(25, 70, 163, 0.3);
+}
+
+.navbar .logo {
+  font-weight: 800 !important;
+  color: #1946a3 !important;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.navbar .logo:hover {
+  color: #a26175 !important;
+  transform: scale(1.05);
+}
+
+.navbar .logo-accent {
+  color: #a26175 !important;
+}
+
+/* Animation pour le menu mobile */
+.MuiDrawer-paper {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Animation pour les items du menu mobile */
+.MuiDrawer-paper .menu-item {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.MuiDrawer-paper .menu-item:hover {
+  transform: translateX(5px);
+}
+
+/* Effet de focus pour l'accessibilité */
+.MuiAppBar-root button:focus-visible {
+  outline: 2px solid #1648a1;
+  outline-offset: 2px;
+}
+
+/* Animation d'entrée pour le drawer */
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.MuiDrawer-paper {
+  animation: slideInLeft 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 960px) {
+  .MuiAppBar-root {
+    backdrop-filter: blur(15px) !important;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar pour le drawer */
+.MuiDrawer-paper::-webkit-scrollbar {
+  width: 6px;
+}
+
+.MuiDrawer-paper::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.MuiDrawer-paper::-webkit-scrollbar-thumb {
+  background: rgba(22, 72, 161, 0.3);
+  border-radius: 3px;
+}
+
+.MuiDrawer-paper::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 72, 161, 0.5);
+}
+
